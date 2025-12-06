@@ -1,0 +1,74 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0b94c00dd2102d146bd7ca0eaa40b5a1, type: 3}
+  m_Name: MerchantDialogue
+  m_EditorClassIdentifier: 
+  data:
+    graphId: 
+    startNodeId: Start
+    nodes:
+    - id: Start
+      characterId: Merchant
+      lineText: Welcome! Looking to buy or just browsing?
+      choices:
+      - choiceText: Show me what you have
+        nextNodeId: Show
+      - choiceText: Just browsing, thanks
+        nextNodeId: Bye
+      nextNodeId: 
+    - id: Show
+      characterId: Merchant
+      lineText: Here are some of my finest wares!
+      choices: []
+      nextNodeId: 
+    - id: Bye
+      characterId: Merchant
+      lineText: No worries. Come back any time.
+      choices: []
+      nextNodeId: 
+  editorNodes:
+  - nodeId: Node_0
+    position: {x: 100, y: 100}
+  - nodeId: Node_1
+    position: {x: 659, y: 120}
+  - nodeId: Node_2
+    position: {x: 893, y: 148}
+  - nodeId: S
+    position: {x: 190, y: 190}
+  - nodeId: SA
+    position: {x: 220, y: 220}
+  - nodeId: SAt
+    position: {x: 250, y: 250}
+  - nodeId: St
+    position: {x: 280, y: 280}
+  - nodeId: Sta
+    position: {x: 310, y: 310}
+  - nodeId: Stat
+    position: {x: 340, y: 340}
+  - nodeId: Statr
+    position: {x: 370, y: 370}
+  - nodeId: Star
+    position: {x: 400, y: 400}
+  - nodeId: Start
+    position: {x: -8, y: 30}
+  - nodeId: Sh
+    position: {x: 460, y: 460}
+  - nodeId: Sho
+    position: {x: 490, y: 490}
+  - nodeId: Show
+    position: {x: 436, y: 40}
+  - nodeId: B
+    position: {x: 550, y: 550}
+  - nodeId: By
+    position: {x: 580, y: 580}
+  - nodeId: Bye
+    position: {x: 435, y: 431}
